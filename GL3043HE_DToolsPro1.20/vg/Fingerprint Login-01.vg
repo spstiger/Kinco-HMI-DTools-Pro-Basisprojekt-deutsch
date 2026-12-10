@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vg ver="2" name="Fingerprint Login-01.vg" type="vector" width="464" height="472" discription="" color="ffffff" btransparent="no">
+    <state id="2">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="1" isgroupmember="no" src=".\image\FL3-01.png"/>
+    </state>
+    <state id="1">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="1" isgroupmember="no" src=".\image\FL2-01.png"/>
+    </state>
+    <state id="0">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="1" isgroupmember="no" src=".\image\FL1-01.png"/>
+    </state>
+</vg>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vg ver="2" name="anzeige_39.vg" type="vector" width="100" height="100" discription="generated" color="ffffff" btransparent="no">
+    <state id="0">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="1">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="2">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="3">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="4">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="5">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="6">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="7">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="8">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="9">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="10">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="11">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="12">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="13">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="14">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="15">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="16">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="17">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="18">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="19">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="20">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="21">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="22">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="23">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="24">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="25">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="26">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="27">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="28">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="29">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="30">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="31">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="32">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="33">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="34">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="35">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="36">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="37">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+    <state id="38">
+        <draw name="" type="rect" pos_sx="0" pos_sy="0" pos_ex="100" pos_ey="100" bHyalineBorder="0" penwidth="2" penstyle="0" pencolor="dfdad5" fillcolor="f5f1ed" UseFill="1" fill="color" GradientFill="false" BackgroundColor="f5f1ed" ForegroundColor="ffffff" nFillType="0" lock_status="0" isgroupmember="no"/>
+    </state>
+</vg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="59002" Name="S_11:Dateibrowser(59002)"/>
+    <ItmOprtLogDt Id="1" NameNum="1" Name="DW_0001" nItemType="65535" nOperLogId="1544" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="1" NameNum="2" Name="DW_0002" nItemType="65535" nOperLogId="1534" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1535" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001:[$Operate_Confirm]" nItemType="0" nOperLogId="1537" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="2" Name="BL_0002:[$Operate_Confirm]" nItemType="0" nOperLogId="1538" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+</SaveItemOprtLog>

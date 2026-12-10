@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="30001" Name="K_1:Decimal Numeric Keyboard(30001)"/>
+    <ItmOprtLogDt Id="1" NameNum="1" Name="DW_0001" nItemType="65535" nOperLogId="1139" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="16" NameNum="1" Name="GP_0001" nItemType="65535" nOperLogId="1161" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="16" NameNum="2" Name="GP_0002" nItemType="65535" nOperLogId="1162" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1158" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="Max:" Lang1="Max:"/>
+    <ItmOprtLogDt Id="17" NameNum="2" Name="TX_0002" nItemType="65535" nOperLogId="1160" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="Min:" Lang1="Min:"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001" nItemType="0" nOperLogId="1141" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="2" Name="BL_0002" nItemType="0" nOperLogId="1140" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="3" Name="BL_0003" nItemType="0" nOperLogId="1142" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="1" Lang1="1"/>
+    <ItmOprtLogDt Id="18" NameNum="4" Name="BL_0004" nItemType="0" nOperLogId="1143" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="2" Lang1="2"/>
+    <ItmOprtLogDt Id="18" NameNum="5" Name="BL_0005" nItemType="0" nOperLogId="1144" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="3" Lang1="3"/>
+    <ItmOprtLogDt Id="18" NameNum="6" Name="BL_0006" nItemType="0" nOperLogId="1145" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="BS" Lang1="BS"/>
+    <ItmOprtLogDt Id="18" NameNum="7" Name="BL_0007" nItemType="0" nOperLogId="1146" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="Enter" Lang1="Enter"/>
+    <ItmOprtLogDt Id="18" NameNum="8" Name="BL_0008" nItemType="0" nOperLogId="1147" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="4" Lang1="4"/>
+    <ItmOprtLogDt Id="18" NameNum="9" Name="BL_0009" nItemType="0" nOperLogId="1148" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="5" Lang1="5"/>
+    <ItmOprtLogDt Id="18" NameNum="10" Name="BL_0010" nItemType="0" nOperLogId="1149" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="6" Lang1="6"/>
+    <ItmOprtLogDt Id="18" NameNum="11" Name="BL_0011" nItemType="0" nOperLogId="1150" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="7" Lang1="7"/>
+    <ItmOprtLogDt Id="18" NameNum="12" Name="BL_0012" nItemType="0" nOperLogId="1151" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="8" Lang1="8"/>
+    <ItmOprtLogDt Id="18" NameNum="13" Name="BL_0013" nItemType="0" nOperLogId="1152" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="9" Lang1="9"/>
+    <ItmOprtLogDt Id="18" NameNum="14" Name="BL_0014" nItemType="0" nOperLogId="1153" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="0" Lang1="0"/>
+    <ItmOprtLogDt Id="18" NameNum="15" Name="BL_0015" nItemType="0" nOperLogId="1154" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="." Lang1="."/>
+    <ItmOprtLogDt Id="18" NameNum="16" Name="BL_0016" nItemType="0" nOperLogId="1155" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="CLR" Lang1="CLR"/>
+    <ItmOprtLogDt Id="18" NameNum="17" Name="BL_0017" nItemType="0" nOperLogId="1156" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="-" Lang1="-"/>
+</SaveItemOprtLog>

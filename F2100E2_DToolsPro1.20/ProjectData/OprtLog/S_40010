@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="40010" Name="S_10:Datum und Uhrzeit einstellen(40010)"/>
+    <ItmOprtLogDt Id="1" NameNum="1" Name="DW_0001" nItemType="65535" nOperLogId="1533" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="1" NameNum="2" Name="DW_0002" nItemType="65535" nOperLogId="1222" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1224" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="2" Name="TX_0002" nItemType="65535" nOperLogId="1226" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001:[$Operate_Confirm]" nItemType="0" nOperLogId="1229" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="2" Name="BL_0002:[$Operate_Confirm]" nItemType="0" nOperLogId="1230" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="64" NameNum="1" Name="LD_0001:[$Time Setting Hour]" nItemType="65535" nOperLogId="1210" bSmAsInptVar="1" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$TimeSet_hour" Num="1">
+            <Param0 Name="$TimeSet_hour" Id="400155" DataType="5" AddrType="SMW" RegAddr="7014" BitLen="16"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="64" NameNum="2" Name="LD_0002:[$Time Setting Minute]" nItemType="65535" nOperLogId="1214" bSmAsInptVar="1" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$TimeSet_min" Num="1">
+            <Param0 Name="$TimeSet_min" Id="400156" DataType="5" AddrType="SMW" RegAddr="7016" BitLen="16"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="64" NameNum="3" Name="LD_0003:[$Time Setting Second]" nItemType="65535" nOperLogId="1218" bSmAsInptVar="1" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$TimeSet_sec" Num="1">
+            <Param0 Name="$TimeSet_sec" Id="400157" DataType="5" AddrType="SMW" RegAddr="7018" BitLen="16"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="84" NameNum="1" Name="CAL_0001" nItemType="0" nOperLogId="1241" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2"/>
+</SaveItemOprtLog>

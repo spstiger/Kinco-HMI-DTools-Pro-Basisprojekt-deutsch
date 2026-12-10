@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<COnePageUseInfo>
+    <Common IsFixedKeyboardPageUseInfo="1" m_usedByAlarmNum="" m_ReferencesToOtherPages=""/>
+    <ItemUseWndStruct0>
+        <Stu nPageNo="29002">
+            <ItemIndex0 ItemID="32" Count="3" ItemNum0="2" ItemNum1="6" ItemNum2="7"/>
+        </Stu>
+    </ItemUseWndStruct0>
+</COnePageUseInfo>

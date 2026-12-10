@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="29004" Name="B_29004:Freischaltung abgelaufen(29004)"/>
+    <ItmOprtLogDt Id="16" NameNum="1" Name="GP_0001" nItemType="65535" nOperLogId="1086" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1085" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="2" Name="TX_0002" nItemType="65535" nOperLogId="1081" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001" nItemType="0" nOperLogId="1084" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="33" NameNum="1" Name="DD_0001:[Zeichen: $Authorization_Password]" nItemType="3" nOperLogId="1082" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="34" NameNum="1" Name="TD_0001" nItemType="65535" nOperLogId="1083" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+</SaveItemOprtLog>

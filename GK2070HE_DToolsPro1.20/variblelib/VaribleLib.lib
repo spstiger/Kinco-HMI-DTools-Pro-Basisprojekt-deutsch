@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VaribleLib version="2501" MaxVarIndex="37" MaxGroupID="1" nMaxKey="1" EmptyCount="0">
+    <ShowHeader nCount="12" ColId0="0" ColId1="1" ColId2="2" ColId3="3" ColId4="4" ColId5="5" ColId6="6" ColId7="7" ColId8="8" ColId9="9" ColId10="12" ColId11="13"/>
+    <Varible VarIndex="1" type="5" name="4X63001" Desc="年" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63001" AddrTypeName="4X" strAddrVal="63001" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="2" type="5" name="4X63002" Desc="月" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63002" AddrTypeName="4X" strAddrVal="63002" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="3" type="5" name="4X63003" Desc="日" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63003" AddrTypeName="4X" strAddrVal="63003" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="4" type="5" name="4X63004" Desc="时" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63004" AddrTypeName="4X" strAddrVal="63004" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="5" type="5" name="4X63005" Desc="分" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63005" AddrTypeName="4X" strAddrVal="63005" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="6" type="5" name="4X63006" Desc="秒" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63006" AddrTypeName="4X" strAddrVal="63006" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="7" type="5" name="4X63007" Desc="周" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63007" AddrTypeName="4X" strAddrVal="63007" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="8" type="5" name="4X63008" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63008" AddrTypeName="4X" strAddrVal="63008" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="9" type="5" name="4X63009" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63009" AddrTypeName="4X" strAddrVal="63009" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="10" type="5" name="4X63010" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63010" AddrTypeName="4X" strAddrVal="63010" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="11" type="5" name="4X63011" Desc="标定起始地址" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63011" AddrTypeName="4X" strAddrVal="63011" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="12" type="5" name="4X63012" nCodeType="7" PLCIndex="5" bHideUI="1" bTagPLCVar="0">
+        <RegAddr portNo="0" plcNo="1" regType="2" addrMode="2" regId="4" regAddr="63012" AddrTypeName="4X" strAddrVal="63012" PLCIndex="5"/>
+    </Varible>
+    <Varible VarIndex="13" type="7" name="RamGes" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="200" regNums="4" AddrTypeName="MW" strAddrVal="200"/>
+    </Varible>
+    <Varible VarIndex="14" type="7" name="RamGesGB" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="204" regNums="4" AddrTypeName="MW" strAddrVal="204"/>
+    </Varible>
+    <Varible VarIndex="15" type="7" name="RamSys" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="208" regNums="4" AddrTypeName="MW" strAddrVal="208"/>
+    </Varible>
+    <Varible VarIndex="16" type="7" name="RamBel" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="212" regNums="4" AddrTypeName="MW" strAddrVal="212"/>
+    </Varible>
+    <Varible VarIndex="17" type="7" name="RamFrei" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="216" regNums="4" AddrTypeName="MW" strAddrVal="216"/>
+    </Varible>
+    <Varible VarIndex="18" type="7" name="RamSysPm" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="220" regNums="4" AddrTypeName="MW" strAddrVal="220"/>
+    </Varible>
+    <Varible VarIndex="19" type="7" name="RamAbPm" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="224" regNums="4" AddrTypeName="MW" strAddrVal="224"/>
+    </Varible>
+    <Varible VarIndex="20" type="7" name="FlGes" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="228" regNums="4" AddrTypeName="MW" strAddrVal="228"/>
+    </Varible>
+    <Varible VarIndex="21" type="7" name="FlGesGB" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="232" regNums="4" AddrTypeName="MW" strAddrVal="232"/>
+    </Varible>
+    <Varible VarIndex="22" type="7" name="FlSys" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="236" regNums="4" AddrTypeName="MW" strAddrVal="236"/>
+    </Varible>
+    <Varible VarIndex="23" type="7" name="FlBel" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="240" regNums="4" AddrTypeName="MW" strAddrVal="240"/>
+    </Varible>
+    <Varible VarIndex="24" type="7" name="FlFrei" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="244" regNums="4" AddrTypeName="MW" strAddrVal="244"/>
+    </Varible>
+    <Varible VarIndex="25" type="7" name="FlSysPm" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="248" regNums="4" AddrTypeName="MW" strAddrVal="248"/>
+    </Varible>
+    <Varible VarIndex="26" type="7" name="FlAbPm" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="252" regNums="4" AddrTypeName="MW" strAddrVal="252"/>
+    </Varible>
+    <Varible VarIndex="27" type="0" name="MessOK" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regId="2" regAddr="400" strAddrVal="400"/>
+    </Varible>
+    <Varible VarIndex="28" type="0" name="MakroAus" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regId="2" regAddr="401" strAddrVal="401"/>
+    </Varible>
+    <Varible VarIndex="29" type="0" name="Immer" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regId="2" regAddr="402" strAddrVal="402"/>
+    </Varible>
+    <Varible VarIndex="30" type="5" name="Versuche" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="256" regNums="2" AddrTypeName="MW" strAddrVal="256"/>
+    </Varible>
+    <Varible VarIndex="31" type="7" name="FlKinco" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="260" regNums="4" AddrTypeName="MW" strAddrVal="260"/>
+    </Varible>
+    <Varible VarIndex="32" type="7" name="RamManuell" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="3" regAddr="64" regNums="4" AddrTypeName="FW"/>
+    </Varible>
+    <Varible VarIndex="33" type="7" name="FlManuell" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="3" regAddr="68" regNums="4" AddrTypeName="FW"/>
+    </Varible>
+    <Varible VarIndex="34" type="5" name="SchonerGlut" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="272" regNums="2" AddrTypeName="MW" strAddrVal="272"/>
+    </Varible>
+    <Varible VarIndex="35" type="5" name="SchonerX" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="274" regNums="2" AddrTypeName="MW" strAddrVal="274"/>
+    </Varible>
+    <Varible VarIndex="36" type="5" name="SchonerY" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regType="1" addrMode="1" regId="1" regAddr="276" regNums="2" AddrTypeName="MW" strAddrVal="276"/>
+    </Varible>
+    <Varible VarIndex="37" type="0" name="SchonerLauf" nCodeType="7" AutoName="0" bTagPLCVar="0">
+        <RegAddr regId="2" regAddr="403" strAddrVal="403"/>
+    </Varible>
+</VaribleLib>

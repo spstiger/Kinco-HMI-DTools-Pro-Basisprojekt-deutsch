@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="40007" Name="S_7:Anmeldung per Fingerabdruck(40007)"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1194" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001:[Wortlampe$Fingerprint Login Status]" nItemType="65535" nOperLogId="1193" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$FingerprintLogin_Status" Num="1">
+            <Param0 Name="$FingerprintLogin_Status" Id="400145" DataType="3" AddrType="SMW" RegAddr="2204" RW="1" BitLen="8"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="18" NameNum="2" Name="BL_0002" nItemType="65535" nOperLogId="1195" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="3" Name="BL_0003" nItemType="65535" nOperLogId="1196" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="4" Name="BL_0004:[Wortlampe$Fingerprint Login Status]" nItemType="65535" nOperLogId="1203" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0" Lang0="Scan fingerprint" Lang1="Fingerabdruck scannen">
+        <pRcrdDtVar bSys="1" VarShowName="$FingerprintLogin_Status" Num="1">
+            <Param0 Name="$FingerprintLogin_Status" Id="400145" DataType="3" AddrType="SMW" RegAddr="2204" RW="1" BitLen="8"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="18" NameNum="5" Name="BL_0005:[Wortlampe$Fingerprint Login Status]" nItemType="65535" nOperLogId="1204" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0" Lang0="Place your finger on the sensor." Lang1="Legen Sie den Finger auf den Sensor.">
+        <pRcrdDtVar bSys="1" VarShowName="$FingerprintLogin_Status" Num="1">
+            <Param0 Name="$FingerprintLogin_Status" Id="400145" DataType="3" AddrType="SMW" RegAddr="2204" RW="1" BitLen="8"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+</SaveItemOprtLog>

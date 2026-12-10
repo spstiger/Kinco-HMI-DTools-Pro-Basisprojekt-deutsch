@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="30003" Name="K_3:ASCII Keyboard(30003)"/>
+    <ItmOprtLogDt Id="16" NameNum="1" Name="GP_0001" nItemType="65535" nOperLogId="1295" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="16" NameNum="2" Name="GP_0002" nItemType="65535" nOperLogId="1297" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="80" Name="BL_0080" nItemType="0" nOperLogId="1270" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="81" Name="BL_0081" nItemType="0" nOperLogId="1268" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="82" Name="BL_0082" nItemType="0" nOperLogId="1266" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="83" Name="BL_0083" nItemType="0" nOperLogId="1264" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="84" Name="BL_0084" nItemType="0" nOperLogId="1276" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="85" Name="BL_0085" nItemType="0" nOperLogId="1262" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="86" Name="BL_0086" nItemType="0" nOperLogId="1274" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="87" Name="BL_0087" nItemType="0" nOperLogId="1318" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="88" Name="BL_0088" nItemType="0" nOperLogId="1316" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="89" Name="BL_0089" nItemType="0" nOperLogId="1294" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="90" Name="BL_0090" nItemType="0" nOperLogId="1296" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="91" Name="BL_0091" nItemType="0" nOperLogId="1320" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="92" Name="BL_0092:[$ASCII_Keyboard_Input_Status]" nItemType="0" nOperLogId="1288" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="93" Name="BL_0093:[$ASCII_Keyboard_Input_Status]" nItemType="0" nOperLogId="1290" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="94" Name="BL_0094" nItemType="0" nOperLogId="1292" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="95" Name="BL_0095" nItemType="0" nOperLogId="1321" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="." Lang1="."/>
+    <ItmOprtLogDt Id="18" NameNum="96" Name="BL_0096:[$ASCII_Keyboard_Input_Status]" nItemType="0" nOperLogId="1289" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="?123" Lang1="?123"/>
+    <ItmOprtLogDt Id="18" NameNum="97" Name="BL_0097" nItemType="0" nOperLogId="1291" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="EN" Lang1="EN"/>
+    <ItmOprtLogDt Id="18" NameNum="98" Name="BL_0098" nItemType="0" nOperLogId="1293" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="," Lang1=","/>
+    <ItmOprtLogDt Id="18" NameNum="99" Name="BL_0099" nItemType="0" nOperLogId="1260" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="100" Name="BL_0100" nItemType="0" nOperLogId="1258" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="101" Name="BL_0101" nItemType="0" nOperLogId="1256" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="102" Name="BL_0102" nItemType="0" nOperLogId="1254" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="103" Name="BL_0103" nItemType="0" nOperLogId="1252" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="104" Name="BL_0104" nItemType="0" nOperLogId="1250" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="105" Name="BL_0105" nItemType="0" nOperLogId="1248" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="106" Name="BL_0106" nItemType="0" nOperLogId="1249" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="z" Lang1="z"/>
+    <ItmOprtLogDt Id="18" NameNum="107" Name="BL_0107" nItemType="0" nOperLogId="1251" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="x" Lang1="x"/>
+    <ItmOprtLogDt Id="18" NameNum="108" Name="BL_0108" nItemType="0" nOperLogId="1253" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="c" Lang1="c"/>
+    <ItmOprtLogDt Id="18" NameNum="109" Name="BL_0109" nItemType="0" nOperLogId="1255" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="v" Lang1="v"/>
+    <ItmOprtLogDt Id="18" NameNum="110" Name="BL_0110" nItemType="0" nOperLogId="1257" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="b" Lang1="b"/>
+    <ItmOprtLogDt Id="18" NameNum="111" Name="BL_0111" nItemType="0" nOperLogId="1259" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="n" Lang1="n"/>
+    <ItmOprtLogDt Id="18" NameNum="112" Name="BL_0112" nItemType="0" nOperLogId="1261" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="m" Lang1="m"/>
+    <ItmOprtLogDt Id="18" NameNum="113" Name="BL_0113" nItemType="0" nOperLogId="1314" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="114" Name="BL_0114" nItemType="0" nOperLogId="1312" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="115" Name="BL_0115" nItemType="0" nOperLogId="1310" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="116" Name="BL_0116" nItemType="0" nOperLogId="1308" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="117" Name="BL_0117" nItemType="0" nOperLogId="1306" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="118" Name="BL_0118" nItemType="0" nOperLogId="1304" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="119" Name="BL_0119" nItemType="0" nOperLogId="1302" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="120" Name="BL_0120" nItemType="0" nOperLogId="1300" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="121" Name="BL_0121" nItemType="0" nOperLogId="1298" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="122" Name="BL_0122" nItemType="0" nOperLogId="1315" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="l" Lang1="l"/>
+    <ItmOprtLogDt Id="18" NameNum="123" Name="BL_0123" nItemType="0" nOperLogId="1313" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="k" Lang1="k"/>
+    <ItmOprtLogDt Id="18" NameNum="124" Name="BL_0124" nItemType="0" nOperLogId="1311" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="j" Lang1="j"/>
+    <ItmOprtLogDt Id="18" NameNum="125" Name="BL_0125" nItemType="0" nOperLogId="1309" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="h" Lang1="h"/>
+    <ItmOprtLogDt Id="18" NameNum="126" Name="BL_0126" nItemType="0" nOperLogId="1307" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="g" Lang1="g"/>
+    <ItmOprtLogDt Id="18" NameNum="127" Name="BL_0127" nItemType="0" nOperLogId="1305" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="f" Lang1="f"/>
+    <ItmOprtLogDt Id="18" NameNum="128" Name="BL_0128" nItemType="0" nOperLogId="1303" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="d" Lang1="d"/>
+    <ItmOprtLogDt Id="18" NameNum="129" Name="BL_0129" nItemType="0" nOperLogId="1301" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="s" Lang1="s"/>
+    <ItmOprtLogDt Id="18" NameNum="130" Name="BL_0130" nItemType="0" nOperLogId="1299" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="a" Lang1="a"/>
+    <ItmOprtLogDt Id="18" NameNum="131" Name="BL_0131" nItemType="0" nOperLogId="1271" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="w" Lang1="w"/>
+    <ItmOprtLogDt Id="18" NameNum="132" Name="BL_0132" nItemType="0" nOperLogId="1269" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="e" Lang1="e"/>
+    <ItmOprtLogDt Id="18" NameNum="133" Name="BL_0133" nItemType="0" nOperLogId="1265" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="t" Lang1="t"/>
+    <ItmOprtLogDt Id="18" NameNum="134" Name="BL_0134" nItemType="0" nOperLogId="1263" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="y" Lang1="y"/>
+    <ItmOprtLogDt Id="18" NameNum="135" Name="BL_0135" nItemType="0" nOperLogId="1267" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="r" Lang1="r"/>
+    <ItmOprtLogDt Id="18" NameNum="136" Name="BL_0136" nItemType="0" nOperLogId="1275" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="u" Lang1="u"/>
+    <ItmOprtLogDt Id="18" NameNum="137" Name="BL_0137" nItemType="0" nOperLogId="1277" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="i" Lang1="i"/>
+    <ItmOprtLogDt Id="18" NameNum="138" Name="BL_0138" nItemType="0" nOperLogId="1317" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="o" Lang1="o"/>
+    <ItmOprtLogDt Id="18" NameNum="139" Name="BL_0139" nItemType="0" nOperLogId="1319" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="p" Lang1="p"/>
+    <ItmOprtLogDt Id="18" NameNum="140" Name="BL_0140" nItemType="0" nOperLogId="1241" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="141" Name="BL_0141" nItemType="0" nOperLogId="1278" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="#" Lang1="#"/>
+    <ItmOprtLogDt Id="18" NameNum="142" Name="BL_0142" nItemType="0" nOperLogId="1279" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="!" Lang1="!"/>
+    <ItmOprtLogDt Id="18" NameNum="143" Name="BL_0143" nItemType="0" nOperLogId="1280" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="@" Lang1="@"/>
+    <ItmOprtLogDt Id="18" NameNum="144" Name="BL_0144" nItemType="0" nOperLogId="1281" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="$" Lang1="$"/>
+    <ItmOprtLogDt Id="18" NameNum="145" Name="BL_0145" nItemType="0" nOperLogId="1282" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="%" Lang1="%"/>
+    <ItmOprtLogDt Id="18" NameNum="146" Name="BL_0146" nItemType="0" nOperLogId="1283" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="&amp;" Lang1="&amp;"/>
+    <ItmOprtLogDt Id="18" NameNum="147" Name="BL_0147" nItemType="0" nOperLogId="1284" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="^" Lang1="^"/>
+    <ItmOprtLogDt Id="18" NameNum="148" Name="BL_0148" nItemType="0" nOperLogId="1285" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="*" Lang1="*"/>
+    <ItmOprtLogDt Id="18" NameNum="149" Name="BL_0149" nItemType="0" nOperLogId="1286" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="(" Lang1="("/>
+    <ItmOprtLogDt Id="18" NameNum="150" Name="BL_0150" nItemType="0" nOperLogId="1287" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0=")" Lang1=")"/>
+    <ItmOprtLogDt Id="18" NameNum="151" Name="BL_0151" nItemType="0" nOperLogId="1243" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="BACK" Lang1="BACK"/>
+    <ItmOprtLogDt Id="18" NameNum="152" Name="BL_0152" nItemType="0" nOperLogId="1242" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="Enter" Lang1="Enter"/>
+    <ItmOprtLogDt Id="18" NameNum="153" Name="BL_0153" nItemType="0" nOperLogId="1272" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="154" Name="BL_0154" nItemType="0" nOperLogId="1273" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="q" Lang1="q"/>
+    <ItmOprtLogDt Id="18" NameNum="155" Name="BL_0155:[$ASCII_Keyboard_Input_Status]" nItemType="0" nOperLogId="1247" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="#+=" Lang1="#+="/>
+    <ItmOprtLogDt Id="18" NameNum="156" Name="BL_0156:[$ASCII_Keyboard_Input_Status]" nItemType="0" nOperLogId="1244" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="157" Name="BL_0157:[$ASCII_Keyboard_Input_Status]" nItemType="0" nOperLogId="1245" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="158" Name="BL_0158:[$ASCII_Keyboard_Input_Status]" nItemType="0" nOperLogId="1246" bRecordOperFollowLabel="1" bNewlyCreated="1" nRecordSource="0" nlangId="0" Lang0="Cap" Lang1="Cap"/>
+</SaveItemOprtLog>

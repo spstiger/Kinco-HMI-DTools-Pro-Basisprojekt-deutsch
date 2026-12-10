@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="40005" Name="S_5:Bestätigung des Bedieners für elektronische Signaturen(40005)"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1442" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="4" Name="TX_0004" nItemType="65535" nOperLogId="1437" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="5" Name="TX_0005" nItemType="65535" nOperLogId="1438" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="6" Name="TX_0006" nItemType="65535" nOperLogId="1439" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="7" Name="TX_0007" nItemType="65535" nOperLogId="1440" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001:[Wortlampe$Signature_Type]" nItemType="0" nOperLogId="1433" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="5" Name="BL_0005" nItemType="0" nOperLogId="1446" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="6" Name="BL_0006:[Wortlampe$Signature_Type]" nItemType="0" nOperLogId="1435" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="7" Name="BL_0007:[Wortlampe$Signature_Type]" nItemType="0" nOperLogId="1436" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="8" Name="BL_0008" nItemType="0" nOperLogId="1445" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="33" NameNum="8" Name="DD_0008:[Zeichen: $Signature_Operator_password]" nItemType="3" nOperLogId="1441" bRcrdDtChng="1" bSmAsInptVar="1" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$Signature_Operator_password" Num="1">
+            <Param0 Name="$Signature_Operator_password" Id="200072" DataType="12" AddrType="SMW" RegAddr="541" BitLen="120"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="33" NameNum="9" Name="DD_0009:[Zeichen: $Signature_Operator_Note]" nItemType="3" nOperLogId="1444" bRcrdDtChng="1" bSmAsInptVar="1" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$Signature_Operator_Note" Num="1">
+            <Param0 Name="$Signature_Operator_Note" Id="200076" DataType="12" AddrType="SMW" RegAddr="605" BitLen="504"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="66" NameNum="2" Name="LD_0002:[$Signature_Operator]" nItemType="65535" nOperLogId="1448" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="68" NameNum="1" Name="LD_0001:[$Signature_Operator_Note]" nItemType="65535" nOperLogId="1447" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+</SaveItemOprtLog>

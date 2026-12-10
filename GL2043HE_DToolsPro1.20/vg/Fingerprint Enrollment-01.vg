@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vg ver="2" name="Fingerprint Enrollment-01.vg" type="vector" width="464" height="472" discription="" color="ffffff" btransparent="no">
+    <state id="4">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="0" isgroupmember="no" src=".\image\FE5-01.png"/>
+    </state>
+    <state id="3">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="0" isgroupmember="no" src=".\image\FE4-01.png"/>
+    </state>
+    <state id="2">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="0" isgroupmember="no" src=".\image\FE3-01.png"/>
+    </state>
+    <state id="1">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="0" isgroupmember="no" src=".\image\FE2-01.png"/>
+    </state>
+    <state id="0">
+        <draw name="" type="image" pos_sx="0" pos_sy="0" pos_ex="464" pos_ey="472" lock_status="0" isgroupmember="no" src=".\image\FE1-01.png"/>
+    </state>
+</vg>

@@ -1,0 +1,3 @@
+# DTools-Pro-Projektdateien (verschlüsselt, teils ohne Endung) und Grafiken byteweise speichern:
+# keine Zeilenend-Umwandlung, kein Textmerge
+* -text

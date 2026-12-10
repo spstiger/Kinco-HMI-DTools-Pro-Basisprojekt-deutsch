@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<MacroLib version="2500" MaxId="2">
+    <Macro Id="1" Name="SpeicherMessen">
+        <UsedVarLib>
+            <Var0 VarShowName="FlAbPm" Num="1">
+                <Param0 Name="FlAbPm" Id="14" DataType="7" AddrType="MW" BitLen="32" />
+            </Var0>
+            <Var1 VarShowName="FlBel" Num="1">
+                <Param0 Name="FlBel" Id="11" DataType="7" AddrType="MW" BitLen="32" />
+            </Var1>
+            <Var2 VarShowName="FlFrei" Num="1">
+                <Param0 Name="FlFrei" Id="12" DataType="7" AddrType="MW" BitLen="32" />
+            </Var2>
+            <Var3 VarShowName="FlGes" Num="1">
+                <Param0 Name="FlGes" Id="8" DataType="7" AddrType="MW" BitLen="32" />
+            </Var3>
+            <Var4 VarShowName="FlGesGB" Num="1">
+                <Param0 Name="FlGesGB" Id="9" DataType="7" AddrType="MW" BitLen="32" />
+            </Var4>
+            <Var5 VarShowName="FlKinco" Num="1">
+                <Param0 Name="FlKinco" Id="19" DataType="7" AddrType="MW" BitLen="32" />
+            </Var5>
+            <Var6 VarShowName="FlSys" Num="1">
+                <Param0 Name="FlSys" Id="10" DataType="7" AddrType="MW" BitLen="32" />
+            </Var6>
+            <Var7 VarShowName="FlSysPm" Num="1">
+                <Param0 Name="FlSysPm" Id="13" DataType="7" AddrType="MW" BitLen="32" />
+            </Var7>
+            <Var8 VarShowName="MakroAus" Num="1">
+                <Param0 Name="MakroAus" Id="16" BitLen="1" />
+            </Var8>
+            <Var9 VarShowName="MessOK" Num="1">
+                <Param0 Name="MessOK" Id="15" BitLen="1" />
+            </Var9>
+            <Var10 VarShowName="RamAbPm" Num="1">
+                <Param0 Name="RamAbPm" Id="7" DataType="7" AddrType="MW" BitLen="32" />
+            </Var10>
+            <Var11 VarShowName="RamBel" Num="1">
+                <Param0 Name="RamBel" Id="4" DataType="7" AddrType="MW" BitLen="32" />
+            </Var11>
+            <Var12 VarShowName="RamFrei" Num="1">
+                <Param0 Name="RamFrei" Id="5" DataType="7" AddrType="MW" BitLen="32" />
+            </Var12>
+            <Var13 VarShowName="RamGes" Num="1">
+                <Param0 Name="RamGes" Id="1" DataType="7" AddrType="MW" BitLen="32" />
+            </Var13>
+            <Var14 VarShowName="RamGesGB" Num="1">
+                <Param0 Name="RamGesGB" Id="2" DataType="7" AddrType="MW" BitLen="32" />
+            </Var14>
+            <Var15 VarShowName="RamSys" Num="1">
+                <Param0 Name="RamSys" Id="3" DataType="7" AddrType="MW" BitLen="32" />
+            </Var15>
+            <Var16 VarShowName="RamSysPm" Num="1">
+                <Param0 Name="RamSysPm" Id="6" DataType="7" AddrType="MW" BitLen="32" />
+            </Var16>
+        </UsedVarLib>
+    </Macro>
+</MacroLib>

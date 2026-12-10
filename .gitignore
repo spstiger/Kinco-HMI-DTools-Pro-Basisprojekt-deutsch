@@ -1,0 +1,35 @@
+# Nie ins Repo: entschlüsselte Projekte enthalten Passwörter im Klartext
+*_decrypted/
+*plaintext*/
+klartext/
+
+# Von Kinco DTools Pro beim Öffnen, Übersetzen und Simulieren erzeugt
+.AutoSaveRecord/
+**/tar/
+fontstring/
+disk/
+tempDLLPath/
+tempSOPath/
+PartCompile/
+cfg.dat
+*.propkg
+Project.pkginfo*
+hmi.hmi
+hmi.info
+hmi.logo
+**/ProjectData/PageUseInfo_bak/
+**/vg/image/tmp/
+**/vg/bakimage/
+
+# Windows und Office
+Thumbs.db
+desktop.ini
+~$*
+
+# Interner Projektstand und Cockpit (nur lokal, nicht öffentlich)
+LIESMICH.md
+cockpit.json
+Doku/
+
+# Vom Generator neben dem Projekt abgelegt (intern)
+*_Uebersetzung_offen.csv

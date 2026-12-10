@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<COnePageUseInfo>
+    <Common IsFixedKeyboardPageUseInfo="1" m_usedByAlarmNum="" m_ReferencesToOtherPages=""/>
+    <ItemUseWndStruct0>
+        <Stu nPageNo="29002">
+            <ItemIndex0 ItemID="33" Count="5" ItemNum0="1" ItemNum1="3" ItemNum2="4" ItemNum3="5" ItemNum4="8"/>
+        </Stu>
+    </ItemUseWndStruct0>
+    <ItemUseWndStruct1>
+        <Stu nPageNo="29003">
+            <ItemIndex0 ItemID="33" Count="3" ItemNum0="2" ItemNum1="3" ItemNum2="4"/>
+        </Stu>
+    </ItemUseWndStruct1>
+    <ItemUseWndStruct2>
+        <Stu nPageNo="29004">
+            <ItemIndex0 ItemID="33" Count="1" ItemNum0="1"/>
+        </Stu>
+    </ItemUseWndStruct2>
+    <ItemUseWndStruct3>
+        <Stu nPageNo="29005">
+            <ItemIndex0 ItemID="33" Count="1" ItemNum0="2"/>
+        </Stu>
+    </ItemUseWndStruct3>
+    <ItemUseWndStruct4>
+        <Stu nPageNo="40003">
+            <ItemIndex0 ItemID="33" Count="3" ItemNum0="5" ItemNum1="6" ItemNum2="1"/>
+        </Stu>
+    </ItemUseWndStruct4>
+    <ItemUseWndStruct5>
+        <Stu nPageNo="40005">
+            <ItemIndex0 ItemID="33" Count="2" ItemNum0="8" ItemNum1="9"/>
+        </Stu>
+    </ItemUseWndStruct5>
+    <ItemUseWndStruct6>
+        <Stu nPageNo="40006">
+            <ItemIndex0 ItemID="33" Count="3" ItemNum0="6" ItemNum1="8" ItemNum2="5"/>
+        </Stu>
+    </ItemUseWndStruct6>
+</COnePageUseInfo>

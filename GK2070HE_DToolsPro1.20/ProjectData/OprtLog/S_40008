@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="40008" Name="S_8:Fingerabdruck erfassen(40008)"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1198" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001:[Wortlampe$Fingerprint Enroll Progress]" nItemType="65535" nOperLogId="1197" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$FingerprintLogin_EnrollProgress" Num="1">
+            <Param0 Name="$FingerprintLogin_EnrollProgress" Id="400144" DataType="3" AddrType="SMW" RegAddr="2203" RW="1" BitLen="8"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="18" NameNum="2" Name="BL_0002" nItemType="65535" nOperLogId="1199" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="3" Name="BL_0003:[Wortlampe$Fingerprint Enroll Progress]" nItemType="65535" nOperLogId="1207" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0" Lang0="1st capture" Lang1="1. Erfassung">
+        <pRcrdDtVar bSys="1" VarShowName="$FingerprintLogin_EnrollProgress" Num="1">
+            <Param0 Name="$FingerprintLogin_EnrollProgress" Id="400144" DataType="3" AddrType="SMW" RegAddr="2203" RW="1" BitLen="8"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="18" NameNum="4" Name="BL_0004:[Wortlampe$Fingerprint Enroll Progress]" nItemType="65535" nOperLogId="1208" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0" Lang0="Place your finger on the sensor." Lang1="Legen Sie den Finger auf den Sensor.">
+        <pRcrdDtVar bSys="1" VarShowName="$FingerprintLogin_EnrollProgress" Num="1">
+            <Param0 Name="$FingerprintLogin_EnrollProgress" Id="400144" DataType="3" AddrType="SMW" RegAddr="2203" RW="1" BitLen="8"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="18" NameNum="6" Name="BL_0006" nItemType="65535" nOperLogId="1200" bSmAsInptVar="1" bRecordOperFollowLabel="1" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+</SaveItemOprtLog>

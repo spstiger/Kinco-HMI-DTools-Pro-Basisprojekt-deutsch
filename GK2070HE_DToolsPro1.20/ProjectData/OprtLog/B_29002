@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SaveItemOprtLog version="1900">
+    <PageInfo No="29002" Name="B_29002:Benutzereigenschaften-Einstellungen(29002)"/>
+    <ItmOprtLogDt Id="17" NameNum="1" Name="TX_0001" nItemType="65535" nOperLogId="1015" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="2" Name="TX_0002" nItemType="65535" nOperLogId="1016" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="3" Name="TX_0003" nItemType="65535" nOperLogId="1017" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="4" Name="TX_0004" nItemType="65535" nOperLogId="1018" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="5" Name="TX_0005" nItemType="65535" nOperLogId="1019" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="6" Name="TX_0006" nItemType="65535" nOperLogId="1023" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="7" Name="TX_0007" nItemType="65535" nOperLogId="1024" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="8" Name="TX_0008" nItemType="65535" nOperLogId="1026" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="9" Name="TX_0009" nItemType="65535" nOperLogId="1029" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="10" Name="TX_0010" nItemType="65535" nOperLogId="1031" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="17" NameNum="11" Name="TX_0011" nItemType="65535" nOperLogId="1035" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="1" Name="BL_0001:[$Set_Modify_Password_Status]" nItemType="0" nOperLogId="1021" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="2" Name="BL_0002" nItemType="0" nOperLogId="1033" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="3" Name="BL_0003" nItemType="0" nOperLogId="1034" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="18" NameNum="4" Name="BL_0004:[$Set_User_Account_Status]" nItemType="0" nOperLogId="1036" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="32" NameNum="2" Name="DD_0002:[numerisch: $Set_Logout_Time]" nItemType="1" nOperLogId="1020" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="32" NameNum="6" Name="DD_0006:[numerisch: $Set_Password_Retention]" nItemType="1" nOperLogId="1028" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="32" NameNum="7" Name="DD_0007:[numerisch: $Set_Password_Modify_Reminder]" nItemType="1" nOperLogId="1030" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="33" NameNum="1" Name="DD_0001:[Zeichen: $Set_User_Password]" nItemType="3" nOperLogId="1014" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="33" NameNum="3" Name="DD_0003:[Zeichen: $Set_User_Name]" nItemType="3" nOperLogId="1022" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="33" NameNum="4" Name="DD_0004:[Zeichen: $Set_User_Description]" nItemType="3" nOperLogId="1025" bRcrdDtChng="1" bSmAsInptVar="1" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$Set_User_Description" Num="1">
+            <Param0 Name="$Set_User_Description" Id="400032" DataType="12" AddrType="SMW" RegAddr="316" BitLen="248"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="33" NameNum="5" Name="DD_0005:[Zeichen: $Set_Confirm_Password]" nItemType="3" nOperLogId="1027" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="33" NameNum="8" Name="DD_0008:[Zeichen: $Set_Employee_Card_ID]" nItemType="3" nOperLogId="1032" bRcrdDtChng="1" bSmAsInptVar="1" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0">
+        <pRcrdDtVar bSys="1" VarShowName="$Set_Employee_Card_ID" Num="1">
+            <Param0 Name="$Set_Employee_Card_ID" Id="400034" DataType="12" AddrType="SMW" RegAddr="380" BitLen="248"/>
+        </pRcrdDtVar>
+    </ItmOprtLogDt>
+    <ItmOprtLogDt Id="64" NameNum="1" Name="LD_0001:[$SYS_ActForPwdExpiration]" nItemType="65535" nOperLogId="1012" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+    <ItmOprtLogDt Id="67" NameNum="2" Name="LD_0002:[$Set_User_Group_ID]" nItemType="65535" nOperLogId="1013" bRecordOperFollowLabel="0" bNewlyCreated="0" nRecordSource="2" nlangId="0"/>
+</SaveItemOprtLog>
