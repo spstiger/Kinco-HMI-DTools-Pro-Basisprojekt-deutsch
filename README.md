@@ -98,6 +98,11 @@ auf dem Panel liegen. Legt eure Benutzer in DTools Pro an und setzt beim Herunte
 - „Übernehmen“ auf der Seite Netzwerk stellt die IP-Adresse sofort um. Danach ist das Panel nur unter der neuen
   Adresse erreichbar.
 
+## Versionen
+
+Was sich von Version zu Version geändert hat, steht im [CHANGELOG](CHANGELOG.md). Die Versionen zum
+Herunterladen findet ihr unter [Releases](https://github.com/spstiger/Kinco-HMI-DTools-Pro-Basisprojekt-deutsch/releases).
+
 ## Lizenz
 
 MIT – siehe [LICENSE](LICENSE). Bereitgestellt von der spstiger GmbH.
