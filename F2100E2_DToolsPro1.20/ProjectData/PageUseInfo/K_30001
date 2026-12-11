@@ -6,4 +6,29 @@
             <ItemIndex0 ItemID="32" Count="3" ItemNum0="2" ItemNum1="6" ItemNum2="7"/>
         </Stu>
     </ItemUseWndStruct0>
+    <ItemUseWndStruct1>
+        <Stu nPageNo="10">
+            <ItemIndex0 ItemID="32" Count="1" ItemNum0="2"/>
+        </Stu>
+    </ItemUseWndStruct1>
+    <ItemUseWndStruct2>
+        <Stu nPageNo="11">
+            <ItemIndex0 ItemID="32" Count="5" ItemNum0="1" ItemNum1="2" ItemNum2="3" ItemNum3="4" ItemNum4="5"/>
+        </Stu>
+    </ItemUseWndStruct2>
+    <ItemUseWndStruct3>
+        <Stu nPageNo="12">
+            <ItemIndex0 ItemID="32" Count="20" ItemNum0="2" ItemNum1="3" ItemNum2="4" ItemNum3="5" ItemNum4="6" ItemNum5="7" ItemNum6="8" ItemNum7="9" ItemNum8="10" ItemNum9="11" ItemNum10="12" ItemNum11="13" ItemNum12="14" ItemNum13="15" ItemNum14="16" ItemNum15="17" ItemNum16="18" ItemNum17="19" ItemNum18="20" ItemNum19="21"/>
+        </Stu>
+    </ItemUseWndStruct3>
+    <ItemUseWndStruct4>
+        <Stu nPageNo="14">
+            <ItemIndex0 ItemID="32" Count="1" ItemNum0="1"/>
+        </Stu>
+    </ItemUseWndStruct4>
+    <ItemUseWndStruct5>
+        <Stu nPageNo="16">
+            <ItemIndex0 ItemID="32" Count="20" ItemNum0="2" ItemNum1="3" ItemNum2="4" ItemNum3="5" ItemNum4="6" ItemNum5="7" ItemNum6="8" ItemNum7="9" ItemNum8="10" ItemNum9="11" ItemNum10="12" ItemNum11="13" ItemNum12="14" ItemNum13="15" ItemNum14="16" ItemNum15="17" ItemNum16="18" ItemNum17="19" ItemNum18="20" ItemNum19="21"/>
+        </Stu>
+    </ItemUseWndStruct5>
 </COnePageUseInfo>

@@ -6,4 +6,9 @@
             <ItemIndex0 ItemID="18" Count="2" ItemNum0="1" ItemNum1="3"/>
         </Stu>
     </ItemUseWndStruct0>
+    <ItemUseWndStruct1>
+        <Stu nPageNo="1">
+            <ItemIndex0 ItemID="18" Count="2" ItemNum0="2" ItemNum1="3"/>
+        </Stu>
+    </ItemUseWndStruct1>
 </COnePageUseInfo>

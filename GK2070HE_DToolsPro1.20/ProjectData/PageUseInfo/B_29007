@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <COnePageUseInfo>
     <Common m_usedByAlarmNum="" m_ReferencesToOtherPages=""/>
+    <ItemUseWndStruct0>
+        <Stu nPageNo="1">
+            <ItemIndex0 ItemID="18" Count="2" ItemNum0="2" ItemNum1="5"/>
+        </Stu>
+    </ItemUseWndStruct0>
 </COnePageUseInfo>
