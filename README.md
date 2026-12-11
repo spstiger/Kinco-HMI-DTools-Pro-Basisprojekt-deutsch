@@ -42,7 +42,7 @@ DTools Pro unter den Projekteinstellungen umstellen.
 
 | Seite                    | Inhalt                                                                                     |
 | ------------------------ | ------------------------------------------------------------------------------------------ |
-| 1 Anzeige & Bedienung    | Helligkeit, Bildschirmschoner, Tastenton, Sprache                                          |
+| 1 Anzeige & Bedienung    | Helligkeit (derzeit nur im Systemmenü einstellbar, siehe Änderungen), Bildschirmschoner, Tastenton, Sprache |
 | 2 Datum & Uhrzeit        | Uhr anzeigen und stellen, Wochentag, Zeitzone                                              |
 | 3 Netzwerk               | IP, Subnetzmaske, Gateway, DNS, DHCP, MAC-Adresse, Einstellung übernehmen; bei zwei LAN je Anschluss eine Seite, umschaltbar |
 | 4 Gerät & Speicher       | Seriennummer, CPU-Last, Arbeits- und Flash-Speicher (System, belegt, frei), USB, SD-Karte  |

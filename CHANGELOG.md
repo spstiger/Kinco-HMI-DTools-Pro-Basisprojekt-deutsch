@@ -2,6 +2,17 @@
 
 Alle Änderungen am Basisprojekt, neueste zuerst. Jede Version gibt es auch als [Release auf GitHub](https://github.com/spstiger/Kinco-HMI-DTools-Pro-Basisprojekt-deutsch/releases).
 
+## v1.0.2 – 11.12.2026
+
+### Bekannte Einschränkung
+
+- **Helligkeit lässt sich derzeit nicht aus dem Projekt einstellen** (alle neun Projekte, Seite „Anzeige &
+  Bedienung“): Die Systemvariable `$Screen_Brightness` lässt sich beschreiben, das Panel übernimmt den Wert aber
+  nicht. Geprüft am GK2070HE und F2100E2 mit DTools Pro 1.20, auch nach einem Firmware-Update. Der Fehler ist an
+  Kinco gemeldet. Bis zur Korrektur stellt ihr die Helligkeit im Systemmenü des Panels ein. Unter dem Schieber steht
+  jetzt ein Hinweis dazu. Schieber und −/+ bleiben, damit sie nach Kincos Korrektur ohne Umbau wirken.
+- Sonst sind Seiten, Texte und Funktionen unverändert.
+
 ## v1.0.1 – 11.12.2026
 
 ### Behoben
