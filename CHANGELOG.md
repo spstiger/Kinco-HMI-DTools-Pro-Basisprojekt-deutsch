@@ -2,6 +2,17 @@
 
 Alle Änderungen am Basisprojekt, neueste zuerst. Jede Version gibt es auch als [Release auf GitHub](https://github.com/spstiger/Kinco-HMI-DTools-Pro-Basisprojekt-deutsch/releases).
 
+## v1.0.3 – 27.12.2026
+
+### Behoben
+
+- **Art der letzten Systemmeldung war vertauscht** (alle neun Projekte, Seite „Systemhinweise“): Fehler erschienen als
+  „Info“. Laut Kinco gilt für `$System_Info_Type`: 0 = Fehler, 1 = Warnung, 2 = Information; bis DTools Pro 1.20.0.2
+  stand es in der Beschreibung andersherum. Geprüft mit einer falschen Anmeldung (Code 2011). Die Hinweisfenster des
+  Panels waren nicht betroffen.
+- Ohne Meldung (Code 0) wird das Feld „Art“ jetzt ausgeblendet.
+- Sonst sind Seiten, Texte und Funktionen unverändert.
+
 ## v1.0.2 – 11.12.2026
 
 ### Bekannte Einschränkung
